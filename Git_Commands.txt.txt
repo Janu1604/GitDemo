@@ -1,0 +1,27 @@
+git  init   // not manditory
+git add . 
+git commit -m "Add new file "
+
+git add remote origin url
+git branch          // not manditory
+git push -u origin master // second time only git push origin master
+
+******************************************
+
+Updated file 
+
+git status
+git add .
+git commit -m "existing file"
+git push origin master
+
+******************************************
+
+Branches
+
+git branch 
+git branch login                     // cereate branch
+git switch login                     // Switch branch
+git branch -Mlogin login2            // Rename branch name
+git branch -D login2                 //Delete Branch
+git branch -a                        // Show all branches
